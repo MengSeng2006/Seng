@@ -1,0 +1,10 @@
+.footer{
+    background-color: gray;
+    height: 200px;
+}
+.footer>.left{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: center;
+}
